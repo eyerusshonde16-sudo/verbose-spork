@@ -1,0 +1,48 @@
+.header {
+    margin: 15px;
+    text-align: center;
+    padding:  10px;
+    background-color: #9370db;
+    color:aliceblue;
+    font-size: 20px;
+    border-radius: 7px;
+    height: 170px;
+}
+.contents {
+    margin: 25px;
+    text-align: center;
+    padding: 10px;
+    background-color: #f0f0f0;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: light;
+    color: rgb(46, 62, 75);
+}
+.contents-title-font-size{
+    font-size: 18px;
+    font-weight: bold;
+    color:black;
+}
+button {
+    margin: 5px;
+    padding: 10px;
+    background-color: rgb(238, 224, 224);
+    border-radius: 4px;
+    border: none;
+    text-align: center;
+    display: block;
+    margin: 7px auto;
+    font-size: 14px;
+
+}
+input {
+    margin: 5px;
+    padding: 10px;
+    background-color: rgb(238, 224, 224);
+    border-radius: 4px;
+    border: none;
+    text-align: center;
+    display: block;
+    margin: 7px auto;
+    font-size: 14px;
+}

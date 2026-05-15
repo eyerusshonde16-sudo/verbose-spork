@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="header">
+      <h3>Metric/Imperial Unit Conversion
+      </h3>
+        
+          <input type="number" placeholder="entervalue">
+          <button id="convert-btn">Convert</button>
+        
+    </div>
+    <div class="contents">
+      <p class="contents-title-font-size">Length (Meter/Feet)</p>
+      <p>1 meters = 3.28084 feet | 1 feet = 0.3048 meters</p>
+    </div>
+    <div class="contents">
+      <p class="contents-title-font-size">Volume (Liters/Gallons)</p>
+      <p>1 liter = 0.264172 gallons | 1 gallon = 3.78541 liters</p>
+    </div>
+    <div class="contents">
+      <p class="contents-title-font-size">Mass (Kilograms/Pounds)</p>
+      <p>1 kilogram = 2.20462 pounds | 1 pound = 0.453592 kilograms</p>
+    </div>
+<script>
+const convertBtn = document.getElementById('convert-btn');
+convertBtn.addEventListener('click', () => {
+  const inputValue = parseFloat(document.querySelector('input[type="number"]').value);
+  
+  if (isNaN(inputValue)) {
+    alert('Please enter a valid number');
+    return;
+  }
+  
+  // Length conversion
+  const metersToFeet = (inputValue * 3.28084).toFixed(2);
+  const feetToMeters = (inputValue * 0.3048).toFixed(2);
+  
+  // Volume conversion
+  const litersToGallons = (inputValue * 0.264172).toFixed(2);
+  const gallonsToLiters = (inputValue * 3.78541).toFixed(2);
+  
+  // Mass conversion
+  const kilogramsToPounds = (inputValue * 2.20462).toFixed(2);
+  const poundsToKilograms = (inputValue * 0.453592).toFixed(2);
+  
+  alert(`Length: ${inputValue} meters = ${metersToFeet} feet | ${inputValue} feet = ${feetToMeters} meters\n` +
+        `Volume: ${inputValue} liters = ${litersToGallons} gallons | ${inputValue} gallons = ${gallonsToLiters} liters\n` +
+        `Mass: ${inputValue} kilograms = ${kilogramsToPounds} pounds | ${inputValue} pounds = ${poundsToKilograms} kilograms`);
+});
+
+</script>
+</body>
+</html>
